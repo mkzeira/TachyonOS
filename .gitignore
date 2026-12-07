@@ -1,0 +1,6 @@
+*.iso
+*.squashfs
+/work/
+/out/
+/iso/
+/root/
